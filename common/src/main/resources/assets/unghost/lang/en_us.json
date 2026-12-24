@@ -1,0 +1,21 @@
+{
+  "key.categories.unghost": "Unghost",
+  "key.unghost.refresh": "Refresh blocks and inventory",
+  "message.unghost.all": "Asked the server for your inventory and the blocks around you",
+  "message.unghost.items_only": "Asked the server for your inventory (blocks need Unghost on the server)",
+  "message.unghost.busy": "Stand still with nothing on the cursor, then try again",
+  "message.unghost.creative": "Close the creative inventory, then try again",
+  "message.unghost.wait": "Just refreshed, wait a second",
+  "hint.unghost.title": "Will not stack:",
+  "hint.unghost.single": "this item never stacks",
+  "hint.unghost.name": "different custom name",
+  "hint.unghost.lore": "different description text",
+  "hint.unghost.damage": "different damage",
+  "hint.unghost.enchantments": "different enchantments",
+  "hint.unghost.repair_cost": "different anvil repair cost",
+  "hint.unghost.empty_tag": "one has an empty data tag, the other has none",
+  "hint.unghost.hidden": "different hidden data from a mod",
+  "hint.unghost.key": "different data: %s",
+  "hint.unghost.key_from": "different data: %1$s (from %2$s)",
+  "hint.unghost.more": "and %s more"
+}

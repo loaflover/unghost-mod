@@ -1,0 +1,13 @@
+plugins { id 'net.neoforged.moddev.legacyforge' }
+apply from: rootProject.file('gradle/common.gradle')
+sourceSets.main {
+    java.srcDir '../common-1.20.1/src/main/java'
+    resources.srcDir '../common-1.20.1/src/main/resources'
+}
+legacyForge { version = forge_120 }
+mixin {
+    add sourceSets.main, 'unghost.refmap.json'
+    config 'unghost.mixins.json'
+}
+dependencies { annotationProcessor 'org.spongepowered:mixin:0.8.5:processor' }
+jar { manifest.attributes('MixinConfigs': 'unghost.mixins.json') }

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": ["${authors}"],
+  "license": "All rights reserved, free to use in modpacks",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.loaflover.unghost.platform.FabricMain"],
+    "client": ["io.github.loaflover.unghost.platform.FabricClient"]
+  },
+  "mixins": ["unghost.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
