@@ -12,6 +12,12 @@ Versions: Forge 1.20.1, Fabric 1.20.1 (needs Fabric API), NeoForge 1.21.1.
 - **Refresh key.** Press **F9** (change it in Options > Controls) to refresh your inventory and the blocks within 4 blocks of you.
 - **Stack hint.** Hold a stack over the same item. If the two will not merge, a tooltip says what differs.
 
+## Seeing it work
+
+Real ghosts are rare. `/unghost test` (operators, or single player with cheats, in survival mode) shows you a sponge and a
+diamond that do not exist. Break or right-click the sponge, and move any other item in your inventory: each ghost is gone about half a second
+later. The refresh key removes both at once.
+
 ## Where to install it
 
 | | Ghost blocks | Ghost items | Refresh key | Stack hint |

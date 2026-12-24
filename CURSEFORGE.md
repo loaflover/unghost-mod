@@ -23,6 +23,9 @@ it belongs to when the data says so.
 
 Every feature has its own switch in `config/unghost.properties`.
 
+**See it working.** Real ghosts are rare. In survival mode, `/unghost test` (operators, or single player with cheats)
+shows you a sponge and a diamond that do not exist, so you can watch them disappear.
+
 ### Do I need it on the server?
 
 - **Single player:** everything works.
@@ -60,8 +63,8 @@ Main: Utility & QoL. Also: Bug Fixes, Server Utility. (Check the names against t
 
 | File | Game | Loader | Needs |
 |---|---|---|---|
-| `unghost-forge-1.20.1-1.0.0.jar` | 1.20.1 | Forge 47 or newer (built with 47.4.32) | nothing else |
-| `unghost-fabric-1.20.1-1.0.0.jar` | 1.20.1 | Fabric Loader 0.15 or newer (built with 0.16.14) | Fabric API |
-| `unghost-neoforge-1.21.1-1.0.0.jar` | 1.21.1 | NeoForge 21.1 (built with 21.1.268) | nothing else |
+| `unghost-forge-1.20.1-1.1.0.jar` | 1.20.1 | Forge 47 or newer (built with 47.4.32) | nothing else |
+| `unghost-fabric-1.20.1-1.1.0.jar` | 1.20.1 | Fabric Loader 0.15 or newer (built with 0.16.14) | Fabric API |
+| `unghost-neoforge-1.21.1-1.1.0.jar` | 1.21.1 | NeoForge 21.1 (built with 21.1.268) | nothing else |
 
 Environment: client and server. License: custom, see `LICENSE` inside each file.

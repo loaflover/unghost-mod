@@ -2,8 +2,11 @@ package io.github.loaflover.unghost.platform;
 
 import io.github.loaflover.unghost.Request;
 import io.github.loaflover.unghost.ServerSide;
+import io.github.loaflover.unghost.TestCommand;
 import io.github.loaflover.unghost.Unghost;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.RegisterCommandsEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLEnvironment;
@@ -20,6 +23,7 @@ public final class ForgeMain {
 
     public ForgeMain(FMLJavaModLoadingContext context) {
         Unghost.init(FMLPaths.CONFIGDIR.get());
+        MinecraftForge.EVENT_BUS.addListener((RegisterCommandsEvent e) -> TestCommand.register(e.getDispatcher()));
         CHANNEL.messageBuilder(Request.class, 0, NetworkDirection.PLAY_TO_SERVER)
                 .encoder(Request::write)
                 .decoder(Request::read)
