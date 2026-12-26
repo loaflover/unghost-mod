@@ -18,6 +18,10 @@ Real ghosts are rare. `/unghost test` (operators, or single player with cheats, 
 diamond that do not exist. Break or right-click the sponge, and move any other item in your inventory: each ghost is gone about half a second
 later. The refresh key removes both at once.
 
+Stand on a full block for this. On a dirt path or farmland the command thinks that the space in front of you is taken.
+
+![Before and after](screenshots/before_and_after.png)
+
 ## Where to install it
 
 | | Ghost blocks | Ghost items | Refresh key | Stack hint |

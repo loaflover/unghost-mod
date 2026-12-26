@@ -55,6 +55,19 @@ The server only answers for blocks within 12 blocks of the player in chunks that
 a request limit. You can turn the answers off or lower the largest radius in the config file.
 
 No data collection, and no connections other than to the server you are playing on. You may use it in any modpack.
+
+## Pictures
+
+In `screenshots`, best first:
+
+| Picture | Title |
+|---|---|
+| `before_and_after.png` | Before and after the refresh key |
+| `why_it_will_not_stack.png` | Why two stacks will not merge |
+| `several_reasons.png` | Every reason is listed |
+| `ghosts.png` | The sponge and the diamond are not really there |
+| `after_refresh.png` | After pressing F9, both are gone |
+
 ## Suggested categories
 
 Main: Utility & QoL. Also: Bug Fixes, Server Utility. (Check the names against the list on the upload page.)
